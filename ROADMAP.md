@@ -9,7 +9,8 @@ Updated: 2026-11-28. Goal: native MCP on generic OpenWrt, typed diagnostics and 
 - [x] Local CLI update with versioned IPK, SHA-256, private temporary UCI/token-state backup and health check; no MCP self-update or automatic rollback. Release workflow, security and pagination tests added.
 - [x] Policy-granted LAN exec and v0.5.1 release preparation merged in [PR #2](https://github.com/melod1n/openwrt-mcp/pull/2), main f1798668. Broad exec grants are root-equivalent, not read-only.
 - [x] Existing upstream primitives include uci_get, uci_apply with confirmation/rollback, ubus introspection/calls, logread and policy-scoped exec. Reuse these.
-- [ ] Verify published release assets/checksums, install/upgrade and end-to-end tests on generic OpenWrt. Merge is not evidence of publication or deployment.
+- [x] Representative deployment smoke check (28 Nov): installed package 0.5.1 on aarch64 OpenWrt-derived firmware; system information and package status readable via MCP. This is an installation/access check, not full end-to-end or release-provenance verification.
+- [ ] Verify published release assets/checksums, reproducible install/upgrade and full end-to-end tests across supported OpenWrt configurations. Merge and a single installed package do not establish publication provenance or complete coverage.
 - [ ] Verify deny-by-default for mutations and unauthorized exec, WAN/guest ingress, LAN exposure and credential transport. HTTP does not encrypt bearer credentials; document secure transport and explicit grants.
 
 ## P0 — monitoring and diagnostics
